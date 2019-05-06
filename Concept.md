@@ -1,5 +1,3 @@
-## Concept
-
 ### FizzService
 FizzService is an intermediate class(MonoBehaviour, DontDestroyOnLoad) designed to work as a bridge between FizzClient and FizzUI. It contains an instance of FizzClient which can be opened and closed according to game client need. It's also used to Subscribe and Unsubscribe channels when the client is opened.
 
