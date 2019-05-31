@@ -1,5 +1,3 @@
-# Integration
-
 ## Download and Import
 
 In order to use the Fizz UI, first, add it within your project. This can be accomplished by manually downloading the unity package from the releases page or by cloning the repository and copy/paste FizzClient and FizzUI folder to your project.
