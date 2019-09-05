@@ -4,7 +4,10 @@ In order to use the Fizz UI, first, add it within your project. This can be acco
 
 ## Initialize
 
-Once you are done with importing you can use a helper class named FizzService to Open/Close FizzClient instance. To do that first you need to replace appId and secret with yours in FizzService. FizzService is set to DontDestroyOnLoad so it will be available throughout the game cycle. 
+Once you are done with importing you can use FizzService to Open/Close FizzClient instance. To do that first you need to replace appId and secret with yours in FizzService. FizzService is set to DontDestroyOnLoad so it will be available throughout the game life cycle. 
+
+`private static readonly string APP_ID = "YOUR_APP_ID";`
+`private static readonly string APP_SECRET = "YOUR_APP_SECRET";`
 
 FizzService can also be used to Add/Remove channels.
 
