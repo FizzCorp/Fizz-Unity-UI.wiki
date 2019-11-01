@@ -5,4 +5,5 @@
   * [User Moderation](https://github.com/FizzCorp/Fizz-Unity-UI/wiki/4.-User-Moderation)
   * [Messaging System Integration](https://github.com/FizzCorp/Fizz-Unity-UI/wiki/5.-Messaging-System-Integration)
   * [Custom Messaging](https://github.com/FizzCorp/Fizz-Unity-UI/wiki/6.-Custom-Messaging)
+  * [Load Balancing](https://github.com/FizzCorp/Fizz-Unity-UI/wiki/7.-Load-Balancing)
 * [Integration](https://github.com/FizzCorp/Fizz-Unity-UI/wiki/Integration)
